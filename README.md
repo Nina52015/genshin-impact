@@ -2,26 +2,36 @@
 
 > 一个用「原神抽卡」的方式点名 / 抽人的小工具。抽到谁，就像抽卡出金一样。
 
-**这个版本修好了官方版的两个毛病：**
+**这个版本修好了官方版的这些问题：**
 
 - ❌ 官方 Electron 版双击后 **卡在加载界面**（进度条永远停在 0%）
 - ❌ **每次启动都要重新导入名单**
+- ❌ 仓库 / 武器界面**部分图标空白**，进出一次才显示
+- ❌ 设置成 **Unlimited 抽**时，星辉 / 星尘余额不增加
 
-**并新增：一圈内点名不重复。**
+**并新增 / 改进：**
+
+- ✅ 一圈内**点名不重复**
+- ✅ **点名记录**写入历史页，独立「点名记录」分类，显示真实姓名
+- ✅ 窗口带边框、启动最大化、兼容高 DPI 缩放
 
 ---
 
-## ⬇️ 直接下载（Windows，解压即用）
+## 📦 下载
 
-### [点这里下载 → genish-impact-win32-x64-fixed.zip（250 MB）](https://github.com/Hina52015/genshin-impact/releases/download/v0.1.3-fix2-fixed/genish-impact-win32-x64-fixed.zip)
+在本仓库的 **Releases** 页面，选择最新的版本下载。
 
-**三步就能用：**
+（历史版本也都保留在那里，想回退旧版可以从 Releases 里取。）
+
+**使用三步：**
 
 1. 下载后 **右键 → 解压到当前文件夹**
 2. 双击里面的 **genish-impact.exe**
 3. 防火墙弹窗 → 点 **允许**；出现「未知发布者」→ **更多信息 → 仍要运行**
 
 > 不需要安装、不需要管理员权限、不需要联网。
+
+> 💡 **升级说明**：直接覆盖原来的程序文件夹即可。抽卡记录、原石、星辉、保底等数据保存在系统的 AppData 目录，不会被覆盖。
 
 ---
 
@@ -60,53 +70,50 @@
 
 ### 1. 修复：Electron 版卡在加载界面（对应上游 Issue #83）
 
-**现象**：Windows 压缩包版双击后，窗口能弹出，但进度条永远停在 Connecting、0%，等多久都不动。
+**现象**：Windows 压缩包版双击后窗口能弹出，但进度条永远停在 Connecting、0%。
 
-**根因**：打包产物中的 static/index.html 引用了 start-f8fe3a3c.js，
-而该版本实际打包出的入口脚本是 start-d03a7c04.js。
-两者不一致 → 入口脚本 404 → SvelteKit 无法 hydrate → 页面停在预渲染的加载画面。
+**根因**：打包产物中的 static/index.html 引用了 start-f8fe3a3c.js，而该版本实际打包出的入口脚本是 start-d03a7c04.js。两者不一致 → 入口脚本 404 → SvelteKit 无法 hydrate → 页面停在预渲染的加载画面。
 
 **修复**：将 index.html 中的引用改为实际存在的 start-d03a7c04.js。
 
 ### 2. 修复：每次启动都要重新导入名单
 
-**根因**：main.js 中 express 使用 listen(0) 随机端口（上游 Issue #52 也提到）。
-浏览器存储按「源（协议+域名+端口）」隔离，端口一变就等于换了一个新网站，
-localStorage 里的名单、设置、保底记录全部丢失。
+**根因**：main.js 中 express 使用 listen(0) 随机端口（上游 Issue #52 也提到）。浏览器存储按「源（协议+域名+端口）」隔离，端口一变就等于换了一个新网站，localStorage 里的名单、设置、保底记录全部丢失。
 
 **修复**：固定端口 47821；若被占用则自动回退到随机端口。
 
-### 3. 新增：点名抽过不重复
+### 3. 修复：仓库 / 武器图标需进出一次才显示
+
+**根因**：图片懒加载的「先设地址、后挂监听」存在竞态。本地加载很快时，load 事件在监听挂上之前就触发了，导致透明度永远为 0。
+
+**修复**：改为先挂监听、再设图片地址，并补充 complete 兜底检查。
+
+### 4. 修复：Unlimited 抽时星辉 / 星尘不增加
+
+**根因**：加奖励与扣抽卡券被写在同一个条件里，无限模式把两者一起跳过了。
+
+**修复**：奖励始终结算，只有扣券受模式影响。
+
+### 5. 新增：点名记录写入历史页
+
+点名抽中的人会记录到「历史记录」页面，并拥有独立的「点名记录」分类。
+同时修复了点名记录显示为 n-0 的问题，现在显示真实姓名。
+
+### 6. 新增：点名抽过不重复
 
 - 一轮内每个人只会被抽到一次
 - 全部抽完自动开启新一轮
 - 每次启动程序时重置本轮（关闭再打开 = 新的一轮）
 
-记录存在 localStorage 的 __md 键，不影响名单本身。
-
-### 4. 改进：随机数质量
+### 7. 改进：随机数质量
 
 点名抽人由 Math.random() 改为 crypto.getRandomValues()，并使用拒绝采样消除取模偏差。
 
-### 5. 改进：窗口
+### 8. 改进：窗口
 
 - 显示系统标题栏（最小化 / 最大化 / 关闭按钮）
 - 启动即最大化，但**保留边框**（不是全屏）
 - 按显示器可用区自动计算尺寸，兼容 350% 等高 DPI 缩放，保证窗口永不超出屏幕
-
-### 改动的文件
-
-只有以下几个（其余与上游一致）：
-
-```
-electron-static/
-├── main.js                                  ← 端口固定 / 窗口 / 缩放
-└── static/
-    ├── index.html                           ← 入口修正 + 启动重置
-    └── internal/immutable/chunks/
-        ├── i18n-9a7a1fd0.js                 ← 点名池过滤 + crypto 随机
-        └── _page-3e92b9ab.js                ← 记录已抽取成员
-```
 
 ---
 
@@ -121,9 +128,9 @@ electron-static/
 
 ## 🙏 致谢
 
-- 上游项目：[animation-picker/genshin-impact](https://github.com/animation-picker/genshin-impact)
+- 上游项目：animation-picker/genshin-impact
 - 原始作者：AguzzTN54、cyanial、luyanci 等
-- 原始 Wish Simulator：[Mantan21/Genshin-Impact-Wish-Simulator](https://github.com/Mantan21/Genshin-Impact-Wish-Simulator)
+- 原始 Wish Simulator：Mantan21/Genshin-Impact-Wish-Simulator
 
 > 上游项目目前已归档（Archived），本仓库为其修复分支。
 
@@ -195,4 +202,5 @@ copies or substantial portions of the Software.
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAM
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, AR
