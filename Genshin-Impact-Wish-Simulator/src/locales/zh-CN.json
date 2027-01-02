@@ -245,7 +245,8 @@
 			"etc": "等",
 			"probIncreased": "获取概率提升！",
 			"eventNote": "活动限定五星角色仅在UP期间，通过对应祈愿获得。",
-			"viewDetails": "具体内容查看【详情】"
+			"viewDetails": "具体内容查看【详情】",
+			"member": "点名"
 		},
 		"result": {
 			"skip": "跳过",

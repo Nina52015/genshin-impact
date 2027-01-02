@@ -93,3 +93,16 @@ localStorage 全部丢失（名单、设置、保底记录）。
    唯一致命的入口引用已修复
 
 **注意**：以上为静态验证，未在真实 Windows 环境运行过（开发环境不含 Windows）。
+
+---
+
+## v5 改动（2027-01-02）
+
+- `shareable-link.js`：btoa 前 UTF-8 转义，修点名十连结果页叉关不掉
+- `history/_list.svelte`：member 类型直接显示姓名，修「姓名.name」
+- `lazyload.js`：新增 update、observer disconnect、rootMargin 200px
+- `_inventory-item.svelte`：武器图改用 lazyLoad，去掉 on:error 删图
+- 点名源码对齐 v4 行为：姓名为真实姓名、写入历史（Roll Call 分类）、
+  一轮不重复 + crypto 拒绝采样
+- 验证：本地托管构建产物真实点击——导入名单十连、叉关闭、历史姓名、
+  武器仓库 104 图标；未在真实 Windows 运行 exe

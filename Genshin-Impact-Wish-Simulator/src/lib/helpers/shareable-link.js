@@ -1,5 +1,7 @@
 const encodeAndMakeLink = (string, path = 'wishitem') => {
-	const encoded = window.btoa(string);
+	// btoa only accepts Latin1; roll-call names are Chinese, so UTF-8 encode first.
+	// Throwing here broke the result screen update and made the close (X) button dead.
+	const encoded = window.btoa(unescape(encodeURIComponent(string)));
 	const link = `${window.location.origin}/screen/${path}?a=${encoded}`;
 	return link;
 };
@@ -18,12 +20,12 @@ export const decodeAndReadData = {
 	},
 
 	single(encoded) {
-		const decoded = window.atob(encoded);
+		const decoded = decodeURIComponent(escape(window.atob(encoded)));
 		return this._read(decoded);
 	},
 
 	multi(encoded) {
-		const decoded = window.atob(encoded);
+		const decoded = decodeURIComponent(escape(window.atob(encoded)));
 		const arrData = decoded.split('|');
 		const readData = arrData.map(this._read);
 		return readData;

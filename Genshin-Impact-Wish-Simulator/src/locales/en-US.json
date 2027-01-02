@@ -245,7 +245,8 @@
 			"etc": "etc.",
 			"probIncreased": "Probability increased !",
 			"eventNote": "5-Star event-exclusive characters can only be obtained in the specified wish during the specified time period(s).",
-			"viewDetails": "View Details for more."
+			"viewDetails": "View Details for more.",
+			"member": "Roll Call"
 		},
 		"result": {
 			"skip": "Skip",

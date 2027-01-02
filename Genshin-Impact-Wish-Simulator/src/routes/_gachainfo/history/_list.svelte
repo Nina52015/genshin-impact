@@ -76,7 +76,7 @@
 							</div>
 						{:else}
 							<div class="cell cell2 star{rarity}">
-								{type === 'weapon' ? $t(name) : $t(`${name}.name`)}
+								{type === 'member' ? name : type === 'weapon' ? $t(name) : $t(`${name}.name`)}
 								{#if rarity > 3} ( {rarity}★ ) {/if}
 							</div>
 						{/if}

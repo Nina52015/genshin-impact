@@ -10,7 +10,7 @@
 	export let banner;
 	let showSelectList = false;
 
-	const list = ['beginner', 'character-event', 'weapon-event', 'standard'];
+	const list = ['member', 'beginner', 'character-event', 'weapon-event', 'standard'];
 	$: nowOpenIndex = list.findIndex((type) => type === banner.toLocaleLowerCase());
 	$: selected = nowOpenIndex < 0 ? 2 : nowOpenIndex;
 

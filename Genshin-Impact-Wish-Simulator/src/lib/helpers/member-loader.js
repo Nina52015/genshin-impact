@@ -24,7 +24,7 @@ export const loadMembers = (f) => {
             if (lineContent.trim() !== '') {
                 let arr = lineContent.split(' ');
                 data.push({
-                    "name": `n-${idx}`,
+                    "name": arr.length == 2 ? arr[1].trim() : lineContent.trim(),
                     "chineseChar": arr.length == 2? arr[1].trim() : lineContent.trim(),
                     "rarity": arr.length == 2 ? parseInt(arr[0]) : 3
                 });

@@ -27,6 +27,7 @@ const roll = async (banner, WishInstance, indexOfBanner) => {
 		const bonusType = randomItem.rarity === 3 ? 'stardust' : 'starglitter';
 		const bonusQty = 20;
 
+		await saveResult({ pity, ...randomItem });
 		const result = { pity, isNew, bonusType, bonusQty, ...randomItem };
 		return result;
 	}

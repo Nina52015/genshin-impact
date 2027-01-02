@@ -59,12 +59,11 @@
 			<span class="gi-{vision} {vision} icon-gradient element" />
 		{:else}
 			<img
-				loading="lazy"
+				use:lazyLoad={$assets[name]}
+				data-placeholder={$assets['face-placeholder.webp']}
 				crossorigin="anonymous"
-				src={$assets[name]}
 				alt={localName}
 				class={weaponType}
-				on:error={(e) => e.target.remove()}
 			/>
 		{/if}
 		{#if qty > 1}
