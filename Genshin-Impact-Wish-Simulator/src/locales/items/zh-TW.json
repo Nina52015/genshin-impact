@@ -1,21 +1,29 @@
 {
+	"a-teaspoon-of-transcendence": "超越之匙",
+	"a-thousand-blazing-suns": "焚曜千陽",
 	"a-thousand-floating-dreams": "千夜浮夢",
 	"absolution": "赦罪",
 	"akuoumaru": "惡王丸",
 	"alley-hunter": "暗巷獵手",
 	"amos-bow": "阿莫斯之弓",
+	"angelos-heptades": "塵光七諭",
 	"astral-vultures-crimson-plumage": "星鷲赤羽",
 	"aqua-simulacra": "若水",
 	"aquila-favonia": "風鷹劍",
+	"athame-artis": "黑蝕",
+	"azurelight": "蒼耀",
 	"beacon-of-the-reed-sea": "葦海信標",
 	"black-tassel": "黑纓槍",
+	"bloodsoaked-ruins": "血染荒城",
 	"bloodtained-greatsword": "沐浴龍血的劍",
 	"calamity-queller": "息災",
 	"cashflow-supervision": "金流監督",
 	"cool-steel": "冷刃",
 	"cranes-echoing-call": "鶴鳴餘音",
 	"crimson_moon_s-semblance": "赤月之形",
+	"dawning-frost": "霜辰",
 	"debate-club": "以理服人",
+	"disaster-and-remorse": "災悔",
 	"dragon_s-bane": "匣裡滅辰",
 	"elegy-for-the-end": "終末嗟嘆之詩",
 	"emerald-orb": "翡玉法球",
@@ -30,14 +38,18 @@
 	"favonius-warbow": "西風獵弓",
 	"ferrous-shadow": "鐵影闊劍",
 	"flower-wreathed-feathers": "綴花之翎",
+	"fractured-halo": "支離輪光",
 	"freedom-sworn": "蒼古自由之誓",
 	"fruitful-hook": "碩果鉤",
+	"gest-of-the-mighty-wolf": "狼的武功歌",
+	"golden-frostbound-oath": "霜結的誓金枝",
 	"haran-geppaku-futsu": "波乱月白经津",
 	"harbinger-of-dawn": "黎明神劍",
 	"hunter_s-path": "獵人之徑",
 	"jadefall-splendor": "碧落之瓏",
 	"kagura_s-verity": "神樂之真意",
 	"key-of-khaj-nisut": "聖顯之鑰",
+	"lightbearing-moonshard": "朏魄含光",
 	"lion_s-roar": "匣裡龍吟",
 	"light-of-foliar-incision": "裁葉萃光",
 	"lithic-blade": "千巖古劍",
@@ -49,8 +61,11 @@
 	"memory-of-dust": "塵世之鎖",
 	"mistsplitter-reforged": "霧切之迴光",
 	"mitternachts-waltz": "幽夜華爾滋",
+	"moonweavers-dawn": "織月者的曙色",
 	"mountain-bracing-bolt": "鎮山之釘",
 	"mouun_s-moon": "曚雲之月",
+	"nightweavers-looking-glass": "紡夜天鏡",
+	"nocturnes-curtain-call": "帷間夜曲",
 	"peak-patrol-song": "岩峰巡歌",
 	"polar-star": "冬極白星",
 	"portable-power-saw": "便攜動力鋸",
@@ -61,11 +76,13 @@
 	"range-gauge": "測距規",
 	"raven-bow": "鴉羽弓",
 	"redhorn-stonethresher": "赤角石潰杵",
+	"reliquary-of-truth": "真語秘匣",
 	"rust": "弓藏",
 	"sacrificial-bow": "祭禮弓",
 	"sacrificial-fragments": "祭禮殘章",
 	"sacrificial-greatsword": "祭禮大劍",
 	"sacrificial-sword": "祭禮劍",
+	"sacrificers-staff": "聖祭者的輝杖",
 	"sharpshooter_s-oath": "神射手之誓",
 	"silvershower-heartstrings": "白雨心弦",
 	"skyrider-sword": "飛天禦劍",
@@ -79,11 +96,15 @@
 	"splendor-of-tranquil-waters": "靜水流湧之輝",
 	"staff-of-homa": "護摩之杖",
 	"staff-of-the-scarlet-sands": "赤沙之杖",
+	"starcallers-watch": "祭星者之望",
 	"sturdy-bone": "彌堅骨",
 	"summit-shaper": "斫峰之刃",
+	"sunny-morning-sleep-in": "寢正月初晴",
 	"surfs-up": "衝浪時光",
+	"symphonist-of-scents": "香韻奏者",
 	"the-alley-flash": "暗巷閃光",
 	"the-bell": "鐘劍",
+	"the-daybreak-chronicles": "黎明破曉之史",
 	"the-dockhands-assistant": "船塢長劍",
 	"the-first-great-magic": "最初的大魔術",
 	"the-flute": "笛劍",
@@ -96,6 +117,7 @@
 	"tulaytullah_s-remembrance": "圖萊拉拉的回憶",
 	"uraku-misugiri": "有樂御簾切",
 	"verdict": "裁斷",
+	"vivid-notions": "溢彩心念",
 	"vortex-vanquisher": "貫虹之槊",
 	"wavebreaker_s-fin": "斷浪長鰭",
 	"wandering-evenstar": "流浪的晚星",
@@ -103,6 +125,10 @@
 	"wine-and-song": "暗巷的酒與詩",
 	"wolf_s-gravestone": "狼的末路",
 	"xiphos-moonlight": "西福斯的月光",
+	"aino": {
+		"name": "愛諾",
+		"title": "妙械咣咣鐺"
+	},
 	"albedo": {
 		"name": "阿貝多",
 		"title": "白堊之子"
@@ -111,10 +137,6 @@
 		"name": "艾爾海森",
 		"title": "誨韜詤言"
 	},
-	"arlecchino": {
-		"name": "阿蕾奇諾",
-		"title": "孤暝厄月"
-	},
 	"amber": {
 		"name": "安柏",
 		"title": "飛行冠軍"
@@ -122,6 +144,10 @@
 	"arataki-itto": {
 		"name": "荒瀧一斗",
 		"title": "花坂豪快"
+	},
+	"arlecchino": {
+		"name": "阿蕾奇諾",
+		"title": "孤暝厄月"
 	},
 	"baizhu": {
 		"name": "白术",
@@ -163,6 +189,10 @@
 		"name": "重雲",
 		"title": "雪融有踪"
 	},
+	"citlali": {
+		"name": "茜特菈莉",
+		"title": "白星黑曜"
+	},
 	"clorinde": {
 		"name": "克洛琳德",
 		"title": "秉燭獮影"
@@ -171,9 +201,17 @@
 		"name": "柯萊",
 		"title": "萃念初蘗"
 	},
+	"columbina": {
+		"name": "哥倫比婭",
+		"title": "空月歸鄉"
+	},
 	"cyno": {
 		"name": "賽諾",
 		"title": "緘秘的裁遣"
+	},
+	"dahlia": {
+		"name": "塔利雅",
+		"title": "頌禮祝祭"
 	},
 	"dehya": {
 		"name": "迪希雅",
@@ -191,9 +229,17 @@
 		"name": "多莉",
 		"title": "夢園藏金"
 	},
+	"durin": {
+		"name": "杜林",
+		"title": "「不熄滅的火」"
+	},
 	"emilie": {
 		"name": "艾梅莉埃",
 		"title": "千縷之蹤"
+	},
+	"escoffier": {
+		"name": "愛可菲",
+		"title": "明絢千韻"
 	},
 	"eula": {
 		"name": "優菈",
@@ -206,6 +252,10 @@
 	"fischl": {
 		"name": "菲謝爾",
 		"title": "断罪皇女！！"
+	},
+	"flins": {
+		"name": "菲林斯",
+		"title": "詭燈陌影"
 	},
 	"freminet": {
 		"name": "菲米尼",
@@ -230,6 +280,26 @@
 	"hu-tao": {
 		"name": "胡桃",
 		"title": "雪霽梅香"
+	},
+	"iansan": {
+		"name": "伊安珊",
+		"title": "熔石百煉"
+	},
+	"ifa": {
+		"name": "伊法",
+		"title": "蔚風引靈"
+	},
+	"illuga": {
+		"name": "葉洛亞",
+		"title": "魘夜燃芯"
+	},
+	"ineffa": {
+		"name": "伊涅芙",
+		"title": "轟隆雷鳴波"
+	},
+	"jahoda": {
+		"name": "雅珂達",
+		"title": "系風攘影"
 	},
 	"jean": {
 		"name": "琴",
@@ -283,13 +353,29 @@
 		"name": "久岐忍",
 		"title": "煩惱刈除"
 	},
+	"lan-yan": {
+		"name": "藍硯",
+		"title": "翦玉編春"
+	},
+	"lauma": {
+		"name": "菈烏瑪",
+		"title": "永月的祀歌"
+	},
 	"layla": {
 		"name": "萊依拉",
 		"title": "綺思晚星"
 	},
+	"linnea": {
+		"name": "莉奈婭",
+		"title": "博聞異旅"
+	},
 	"lisa": {
 		"name": "麗莎",
 		"title": "蔷薇魔女"
+	},
+	"lohen": {
+		"name": "洛恩",
+		"title": "恣銳鋒鏃"
 	},
 	"lynette": {
 		"name": "琳妮特",
@@ -298,6 +384,10 @@
 	"lyney": {
 		"name": "林尼",
 		"title": "惑光幻戲"
+	},
+	"mavuika": {
+		"name": "瑪薇卡",
+		"title": "焚夜以炎"
 	},
 	"mika": {
 		"name": "米卡",
@@ -319,9 +409,17 @@
 		"name": "娜維婭",
 		"title": "明花蔓舵"
 	},
+	"nefer": {
+		"name": "奈芙爾",
+		"title": "湮沙的秘聞"
+	},
 	"neuvillette": {
 		"name": "那維萊特",
 		"title": "諭告的潮音"
+	},
+	"nicole": {
+		"name": "尼可",
+		"title": "喧寂於心"
 	},
 	"nilou": {
 		"name": "妮露",
@@ -339,6 +437,10 @@
 		"name": "歐洛倫",
 		"title": "深黯的謎煙"
 	},
+	"prune": {
+		"name": "布倫妮",
+		"title": "稚夢歸心"
+	},
 	"qiqi": {
 		"name": "七七",
 		"title": "凍凍回魂夜"
@@ -354,6 +456,10 @@
 	"rosaria": {
 		"name": "羅莎莉麗",
 		"title": "棘冠恩典"
+	},
+	"sandrone": {
+		"name": "桑多涅",
+		"title": "鏡水析謬"
 	},
 	"sangonomiya-kokomi": {
 		"name": "珊瑚宫心海",
@@ -379,6 +485,10 @@
 		"name": "希格雯",
 		"title": "龍女妙變"
 	},
+	"skirk": {
+		"name": "絲柯克",
+		"title": "虛淵暗星"
+	},
 	"sucrose": {
 		"name": "砂糖",
 		"title": "無害甜度"
@@ -394,6 +504,14 @@
 	"tighnari": {
 		"name": "渡來介者",
 		"title": "淺蔚輕行"
+	},
+	"varesa": {
+		"name": "瓦雷莎",
+		"title": "悠暇豪勁"
+	},
+	"varka": {
+		"name": "法爾伽",
+		"title": "北風騎士"
 	},
 	"venti": {
 		"name": "溫迪",
@@ -451,6 +569,10 @@
 		"name": "宵宫",
 		"title": "琉焰華舞"
 	},
+	"yumemizuki-mizuki": {
+		"name": "夢見月瑞希",
+		"title": "綺夢繾綣"
+	},
 	"yun-jin": {
 		"name": "雲堇",
 		"title": "紅毹嬋娟"
@@ -458,5 +580,9 @@
 	"zhongli": {
 		"name": "鍾離",
 		"title": "塵世閒遊"
+	},
+	"zibai": {
+		"name": "茲白",
+		"title": "駒隙隱泉"
 	}
 }

@@ -39,6 +39,9 @@
 		"ode-to-the-dawn-breeze": "#Ballade# der Morgenbrise",
 		"adrift-in-the-harbor": "#Flüchtige# Bekanntschaft",
 		"ambrosial-essence": "Ambrosische Essenz",
+		"ancient-flame-ablaze": "#Alte Flamme# lodernd hell",
+		"angels-reverie": "Des #Engels# Tagträumerei",
+		"astral-actuation": "Astrale Aktivierung",
 		"auric-blaze": "#Sengende Sonne# und glühendes Gold",
 		"azure-excursion": "#Fluss# der blassen Blätter",
 		"ballad-in-goblets": "Balladen in #Bechern#",
@@ -46,40 +49,59 @@
 		"caution-in-confidence": "#Verhaltene# Zuversicht",
 		"chanson-of-many-waters": "Chanson der #Ströme#",
 		"conjuring-chiaroscuro": "Zauber zwischen #Licht und Schatten#",
+		"cornucopia-of-contention": "#Füllhorn# des Wettstreits",
 		"dance-of-lantern": "Tanz der #Laternen#",
+		"dawns-drifting-reverie": "#Träumerei# zur Morgenstund",
 		"decree-of-the-deeps": "Gebot über die #Meerestiefen#",
+		"dewlit-tranquility": "Quelle des #Taus#",
 		"discerner-of-enigmas": "Lüftung himmlischer #Geheimnisse#",
 		"drifting-luminescence": "Treibende #Perle#",
 		"everbloom-violet": "Violette #Blütenwolken#",
 		"farewell-of-snezhnaya": "Lebe wohl, #winterliche Stadt#",
 		"forgefires-blessing": "Segen des #Schmiedefeuers#",
 		"from-ashes-reborn": "Aus der #Glut# wiedergeboren",
+		"frostedge-nocturne": "#Frostedge# Nocturne",
 		"gentry-of-hermitage": "Abgeschiedener #Adel#",
+		"harmonious-abundance": "Aurora des #Überflusses#",
 		"illuminating-lightning": "#Blitzjagd# durch die Nacht",
 		"immaculate-pulse": "Pulsierendes #Leben#",
 		"in-the-name-of-the-rosula": "Im Namen der #Rosula#",
 		"invitation-to-mundane-life": "Bombastische #Einladung#",
+		"la-chanson-cerise": "La Chanson #Cerise#",
 		"leaves-in-the-wind": "#Blätter# im Wind",
 		"moment-of-bloom": "#Augenblick# des Erblühens",
+		"moonsong-of-the-groves": "#Mondgesang# der Wälder",
 		"of-silken-clouds-woven": "Gewebt aus #seidenen Wolken#",
 		"oni_s-royale": "#Oni#bankett",
 		"piercing-shots-crimson-wake": "Sprudelndes Rot am #Ende des Pfeils#",
 		"reign-of-serenity": "Im Schatten der #Welt#",
+		"remembrance-of-jade-and-stone": "Gedenken an #Jade und Stein#",
 		"romaritime-meluserenity": "#Sanfte# Meluseele",
+		"roving-chalice-of-dewgrass": "Wanderkelch #des Taugrases#",
+		"rubedo-of-white-stone-born": "Rubedo, aus #weißem Stein# geboren",
 		"sharktacular-surfari": "Haiterer Wellenritt",
 		"secretum-secretorum": "#Rätselhafte# Worte",
 		"seeker-of-flame-wrought-secrets": "#Flammenjäger# der Geheimnisse",
+		"somnias-a-luna": "Somnias a #Luna#",
 		"sparkling-steps": "#Flammende# Schritte",
+		"starry-nights-whispers": "#Flüstern der# Sternennacht",
 		"tapestry-of-golden-flames": "Flammengalaxie",
 		"tempestuous-destiny": "Stürmisches #Schicksal#",
+		"temptation-of-the-crimson-sands": "Verführung der #roten Sande#",
 		"the-crane-soars-skyward": "#Kranichsilhouette# inmitten der Wolken",
 		"the-hearths-ashen-shadow": "#Schattenasche# am Kamin",
 		"the-heron_s-court": "#Kranich#hof",
+		"the-lone-light-knocks-at-night": "Nachtbesuch des #einsamen Lichts#",
 		"the-moongrass-enlightenment": "Erleuchtung des #Mondgrases#",
+		"the-northerly-winds-song-of-triumph": "Triumphlied des #Nordwinds#",
 		"the-transcendent-one-returns": "Rückkehr aus der #Abgeschiedenheit#",
+		"thunder-rends-the-plains-on-high": "#Donnerhall# durchzieht die Himmel",
+		"to-the-looking-glass-the-mademoiselle-said": "Teegesellschaft #hinterm Spiegel#",
 		"twilight-arbiter": "#Schiedsspruch# der Dämmerung",
 		"twirling-lotus": "Wirbelnder #Lotos#",
-		"viridescent-vigil": "Wachgang im #Dickicht#"
+		"viridescent-vigil": "Wachgang im #Dickicht#",
+		"void-stars-advent": "Ankunft des #Sterns der Leere#",
+		"ya-hoho-compendium": "Enzyklopädie #Ja-hoho!#"
 	},
 	"editor": {
 		"bannerConfig": "{banner} Einstellung",
@@ -336,6 +358,30 @@
 			"breeze-of-sabaa": {
 				"name": "Atem des Sabaa",
 				"description": "Nilous elegante Kleidung. Ein federleichtes, scheinbar aus tausend Blumen gewobenes Kleid, das wie der Ostwind zur Morgendämmerung von einem feinen Duft begleitet gute Wünsche aus dem Land der Märchen mitbringt."
+			},
+			"cherries-snow-laden": {
+				"name": "Schneebedeckte Kirschen",
+				"description": "Hu Taos Kleidung. Sie ist in einer helleren Farbe gehalten als die dunkle Zeremonienkleidung des Bestattungsinstituts Wangsheng und ein besonderes Geschenk ihrer guten Freundin Xiangling. Die Sonnenbrille wiederum stammt aus der persönlichen Sammlung von Hu Tao."
+			},
+			"new-years-cheers": {
+				"name": "Neujahrsjubel",
+				"description": "Xianglings Kleidung. Der rote Mantel leuchtet wie ein angeheizter Herd im kalten Wind und wird von einer Mütze gekrönt, die auf Anregung von Hu Tao von Guobas Aussehen inspiriert wurde, was Xiangling natürlich sehr gefällt."
+			},
+			"tranquil-banquet": {
+				"name": "Ruhiges Festmah",
+				"description": "Yelans Kleidung für Feiertage, elegant und dennoch schick. Sie vermittelt eine entspannte Stimmung, ist aber gleichzeitig auch eine Art „aggressiver“ Tarnung …"
+			},
+			"adventures-in-blazing-hue": {
+				"name": "Feurige Wanderung",
+				"description": "Bennetts Kleidung für seine Reise durch Natlan. In einem glücksbringenden Seeblau mit einem Hauch von leuchtendem Orange gefärbt, strahlt diese Kleidung eine überbordende Vitalität aus, die zu dem Land passt, in dem sie getragen wird."
+			},
+			"melusent-gift": {
+				"name": "Geschenk der Melusinen",
+				"description": "Ein Überraschungsgeschenk für Neuvillette. Die Überraschung war nicht nur das Geschenk selbst, sondern auch die vielen kleinen helfenden Hände, die an seiner Herstellung beteiligt waren. Wie Flüsse ins weite Meer münden, können sich auch Tautropfen zu einem Wunder ansammeln, das in allen sieben Farben schimmert."
+			},
+			"rainlit-bamboo-reverie": {
+				"name": "Ein Traum von Regen und Bambus",
+				"description": "Yaoyaos Kleidung. Klare Schatten der jungen Triebe fallen auf den Schreibtisch, manchmal ist der hereinkommende Gast nicht der spielerische Wind."
 			}
 		}
 	},
@@ -460,6 +506,7 @@
 		"proceedPayment": "Zahlung abschließen",
 		"qty": "Anzahl",
 		"insufficient": "Unzureichende Zahlmittel",
+		"maxCharacter": "Obtained the maximum possible amount of Stella Fortuna",
 		"crystalTopup": "Kristalle aufladen",
 		"initialBonus": "Inklusive Bonus",
 		"bonus": "Bonus",

@@ -1,21 +1,30 @@
 {
+	"a-teaspoon-of-transcendence": "A Teaspoon of Transcendence",
+	"a-thousand-blazing-suns": "A Thousand Blazing Suns",
 	"a-thousand-floating-dreams": "A Thousand Floating Dreams",
 	"absolution": "Absolution",
 	"akuoumaru": "Akuoumaru",
 	"alley-hunter": "Alley Hunter",
 	"amos-bow": "Amos' Bow",
+	"angelos-heptades": "Angelo's Heptades",
 	"astral-vultures-crimson-plumage": "Astral Vulture's Crimson Plumage",
 	"aqua-simulacra": "Aqua Simulacra",
 	"aquila-favonia": "Aquila Favonia",
+	"athame-artis": "Athame Artis",
+	"azurelight": "Azurelight",
 	"beacon-of-the-reed-sea": "Beacon of the Reed Sea",
 	"black-tassel": "Black Tassel",
+	"bloodsoaked-ruins": "Bloodsoaked Ruins",
 	"bloodtained-greatsword": "Bloodtained Greatsword",
+	"breezeborne-refrain": "Breezeborne Refrain",
 	"calamity-queller": "Calamity Queller",
 	"cashflow-supervision": "Cashflow Supervision",
 	"cool-steel": "Cool Steel",
 	"cranes-echoing-call": "Crane's Echoing Call",
 	"crimson_moon_s-semblance": "Crimson Moon's Semblance",
+	"dawning-frost": "Dawning Frost",
 	"debate-club": "Debate Club",
+	"disaster-and-remorse": "Disaster and Remorse",
 	"dragon_s-bane": "Dragon's Bane",
 	"elegy-for-the-end": "Elegy for the End",
 	"emerald-orb": "Emerald Orb",
@@ -30,14 +39,18 @@
 	"favonius-warbow": "Favonius Warbow",
 	"ferrous-shadow": "Ferrous Shadow",
 	"flower-wreathed-feathers": "Flower-Wreathed Feathers",
+	"fractured-halo": "Fractured Halo",
 	"freedom-sworn": "Freedom-Sworn",
 	"fruitful-hook": "Fruitful Hook",
+	"gest-of-the-mighty-wolf": "Gest of the Mighty Wolf",
+	"golden-frostbound-oath": "Golden Frostbound Oath",
 	"haran-geppaku-futsu": "Haran Geppaku Futsu",
 	"harbinger-of-dawn": "Harbinger of Dawn",
 	"hunter_s-path": "Hunter's Path",
 	"jadefall-splendor": "Jadefall's Splendor",
 	"kagura_s-verity": "Kagura's Verity",
 	"key-of-khaj-nisut": "Key of Khaj-Nisut",
+	"lightbearing-moonshard": "Lightbearing Moonshard",
 	"light-of-foliar-incision": "Light of Foliar Incision",
 	"lion_s-roar": "Lion's Roar",
 	"lithic-blade": "Lithic Blade",
@@ -49,8 +62,11 @@
 	"memory-of-dust": "Memory of Dust",
 	"mistsplitter-reforged": "Mistsplitter Reforged",
 	"mitternachts-waltz": "Mitternachts Waltz",
+	"moonweavers-dawn": "Moonweaver's Dawn",
 	"mountain-bracing-bolt": "Mountain-Bracing Bolt",
 	"mouun_s-moon": "Mouun's Moon",
+	"nightweavers-looking-glass": "Nightweaver's Looking Glass",
+	"nocturnes-curtain-call": "Nocturne's Curtain Call",
 	"peak-patrol-song": "Peak Patrol Song",
 	"polar-star": "Polar Star",
 	"portable-power-saw": "Portable Power Saw",
@@ -61,12 +77,15 @@
 	"range-gauge": "Range Gauge",
 	"raven-bow": "Raven Bow",
 	"redhorn-stonethresher": "Redhorn Stonethresher",
+	"reliquary-of-truth": "Reliquary of Truth",
 	"rust": "Rust",
 	"sacrificial-bow": "Sacrificial Bow",
 	"sacrificial-fragments": "Sacrificial Fragments",
 	"sacrificial-greatsword": "Sacrificial Greatsword",
 	"sacrificial-sword": "Sacrificial Sword",
+	"sacrificers-staff": "Sacrificer's Staff",
 	"sharpshooter_s-oath": "Sharpshooter's Oath",
+	"silverdawn": "Silverdawn",
 	"silvershower-heartstrings": "Silvershower Heartstrings",
 	"skyrider-sword": "Skyrider Sword",
 	"skyward-atlas": "Skyward Atlas",
@@ -79,11 +98,15 @@
 	"splendor-of-tranquil-waters": "Splendor of Tranquil Waters",
 	"staff-of-homa": "Staff of Homa",
 	"staff-of-the-scarlet-sands": "Staff of the Scarlet Sands",
+	"starcallers-watch": "Starcaller's Watch",
 	"sturdy-bone": "Sturdy Bone",
 	"summit-shaper": "Summit Shaper",
+	"sunny-morning-sleep-in": "Sunny Morning Sleep In",
 	"surfs-up": "Surf's Up",
+	"symphonist-of-scents": "Symphonist of Scents",
 	"the-alley-flash": "The Alley Flash",
 	"the-bell": "The Bell",
+	"the-daybreak-chronicles": "The Daybreak Chronicles",
 	"the-dockhands-assistant": "The Dockhand's Assistant",
 	"the-first-great-magic": "The First Great Magic",
 	"the-flute": "The Flute",
@@ -93,9 +116,11 @@
 	"thrilling-tales-of-dragon-slayers": "Thrilling Tales of Dragon Slayers",
 	"thundering-pulse": "Thundering Pulse",
 	"tome-of-the-eternal-flow": "Tome of the Eternal Flow",
+	"torrents-of-spring": "Torrents of Spring",
 	"tulaytullah_s-remembrance": "Tulaytullah's Remembrance",
 	"uraku-misugiri": "Uraku Misugiri",
 	"verdict": "Verdict",
+	"vivid-notions": "Vivid Notions",
 	"vortex-vanquisher": "Vortex Vanquisher",
 	"wavebreaker_s-fin": "Wavebreaker's Fin",
 	"wandering-evenstar": "Wandering Evenstar",
@@ -103,6 +128,10 @@
 	"wine-and-song": "Wine and Song",
 	"wolf_s-gravestone": "Wolf's Gravestone",
 	"xiphos-moonlight": "Xiphos' Moonlight",
+	"aino": {
+		"name": "Aino",
+		"title": "Clinky-Clank Gadgets-A-Gogo"
+	},
 	"albedo": {
 		"name": "Albedo",
 		"title": "Kreideprinz"
@@ -111,17 +140,25 @@
 		"name": "Alhaitham",
 		"title": "Admonishing Instruction"
 	},
-	"arlecchino": {
-		"name": "Arlecchino",
-		"title": "Dire Balemoon"
+	"alyosha": {
+		"name": "Alyosha",
+		"title": "Swift-Striding Hound"
 	},
 	"amber": {
 		"name": "Amber",
 		"title": "Outrider Knights of Favonius"
 	},
+	"anastasya": {
+		"name": "Anastasya",
+		"title": "Frostcrown Revival"
+	},
 	"arataki-itto": {
 		"name": "Arataki Itto",
 		"title": "Hanamizaka Heroics"
+	},
+	"arlecchino": {
+		"name": "Arlecchino",
+		"title": "Dire Balemoon"
 	},
 	"baizhu": {
 		"name": "Baizhu",
@@ -159,6 +196,10 @@
 		"name": "Chongyun",
 		"title": "Frozen Ardor"
 	},
+	"citlali": {
+		"name": "Citlali",
+		"title": "Obsidian Opalstar"
+	},
 	"clorinde": {
 		"name": "Clorinde",
 		"title": "Candlebearer, Shadowhunter"
@@ -171,9 +212,21 @@
 		"name": "Collei",
 		"title": "Sprout of Rebirth"
 	},
+	"columbina": {
+		"name": "Columbina",
+		"title": "Welkin Moon’s Homecoming"
+	},
 	"cyno": {
 		"name": "Cyno",
 		"title": "Judicator of Secrets"
+	},
+	"dahlia": {
+		"name": "Dahlia",
+		"title": "Ode and Oblation"
+	},
+	"danica": {
+		"name": "Danica",
+		"title": "Winter Palace's Attendant Shadow"
 	},
 	"dehya": {
 		"name": "Dehya",
@@ -191,9 +244,17 @@
 		"name": "Dori",
 		"title": "Treasure of Dream Garden"
 	},
+	"durin": {
+		"name": "Durin",
+		"title": "“The Undying Fire”"
+	},
 	"emilie": {
 		"name": "Emilie",
 		"title": "A Thousand Scents Traced"
+	},
+	"escoffier": {
+		"name": "Escoffier",
+		"title": "Tasteful Excellence"
 	},
 	"eula": {
 		"name": "Eula",
@@ -206,6 +267,10 @@
 	"fischl": {
 		"name": "Fischl",
 		"title": "Prinzessin der Verurteilung!"
+	},
+	"flins": {
+		"name": "Flins",
+		"title": "Shadowy Lights, Stranger Wights"
 	},
 	"freminet": {
 		"name": "Freminet",
@@ -230,6 +295,26 @@
 	"hu-tao": {
 		"name": "Hu Tao",
 		"title": "Fragrance in Thaw"
+	},
+	"iansan": {
+		"name": "Iansan",
+		"title": "Tempered in Molten Stone"
+	},
+	"ifa": {
+		"name": "Ifa",
+		"title": "In the Wake of Wandering Winds"
+	},
+	"illuga": {
+		"name": "Illuga",
+		"title": "Nightmare’s Burning Heart"
+	},
+	"ineffa": {
+		"name": "Ineffa",
+		"title": "Boom Boom Thunderwave"
+	},
+	"jahoda": {
+		"name": "Jahoda",
+		"title": "Windthreading Shadow"
 	},
 	"jean": {
 		"name": "Jean",
@@ -283,13 +368,29 @@
 		"name": "Kuki Shinobu",
 		"title": "Mender of Tribulations"
 	},
+	"lan-yan": {
+		"name": "Lan Yan",
+		"title": "Spring Woven From Jade"
+	},
+	"lauma": {
+		"name": "Lauma",
+		"title": "Evermoon’s Sacrament Song"
+	},
 	"layla": {
 		"name": "Layla",
 		"title": "Fantastical Evening Star"
 	},
+	"linnea": {
+		"name": "Linnea",
+		"title": "Augur of Wonders"
+	},
 	"lisa": {
 		"name": "Lisa",
 		"title": "Knight of Favonius Librarian"
+	},
+	"lohen": {
+		"name": "Lohen",
+		"title": "Sharpened Arrowhead"
 	},
 	"lynette": {
 		"name": "Lynette",
@@ -298,6 +399,10 @@
 	"lyney": {
 		"name": "Lyney",
 		"title": "Spectacle of Phantasmagoria"
+	},
+	"mavuika": {
+		"name": "Mavuika",
+		"title": "Night-Igniting Flame"
 	},
 	"mika": {
 		"name": "Mika",
@@ -319,9 +424,17 @@
 		"name": "Navia",
 		"title": "Helm of the Radiant Rose"
 	},
+	"nefer": {
+		"name": "Nefer",
+		"title": "Secret Beneath the Sands"
+	},
 	"neuvillette": {
 		"name": "Neuvillette",
 		"title": "Ordainer of Inexorable Judgment"
+	},
+	"nicole": {
+		"name": "Nicole",
+		"title": "Clamor Within"
 	},
 	"nilou": {
 		"name": "Nilou",
@@ -339,6 +452,10 @@
 		"name": "Ororon",
 		"title": "Shadow of the Night-Wind"
 	},
+	"prune": {
+		"name": "Prune",
+		"title": "Childlike Dreams Cherished"
+	},
 	"qiqi": {
 		"name": "Qiqi",
 		"title": "Icy Resurrection"
@@ -354,6 +471,10 @@
 	"rosaria": {
 		"name": "Rosaria",
 		"title": "Thorny Benevolence"
+	},
+	"sandrone": {
+		"name": "Sandrone",
+		"title": "Mirrored Analysis"
 	},
 	"sangonomiya-kokomi": {
 		"name": "Sangonomiya Kokomi",
@@ -379,6 +500,10 @@
 		"name": "Sigewinne",
 		"title": "Wondrous Dragonheir"
 	},
+	"skirk": {
+		"name": "Skirk",
+		"title": "Void Star"
+	},
 	"sucrose": {
 		"name": "Sucrose",
 		"title": "Harmless Sweetie"
@@ -394,6 +519,14 @@
 	"tighnari": {
 		"name": "Tighnari",
 		"title": "Verdant Strider"
+	},
+	"varesa": {
+		"name": "Varesa",
+		"title": "Strength in Serenity"
+	},
+	"varka": {
+		"name": "Varka",
+		"title": "Knight of Boreas"
 	},
 	"venti": {
 		"name": "Venti",
@@ -451,6 +584,10 @@
 		"name": "Yoimiya",
 		"title": "Frolicking Flames"
 	},
+	"yumemizuki-mizuki": {
+		"name": "Yumemizuki Mizuki",
+		"title": "Embrace of Enchanting Dreams"
+	},
 	"yun-jin": {
 		"name": "Yun Jin",
 		"title": "Stage Lucida"
@@ -458,5 +595,9 @@
 	"zhongli": {
 		"name": "Zhongli",
 		"title": "Vago Mundo"
+	},
+	"zibai": {
+		"name": "Zibai",
+		"title": "White Horse’s Fleeting Spring"
 	}
 }

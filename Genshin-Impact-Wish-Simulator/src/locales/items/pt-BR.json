@@ -1,21 +1,29 @@
 {
+	"a-teaspoon-of-transcendence": "Chave da Transcendência",
+	"a-thousand-blazing-suns": "Mil Sóis Ardentes",
 	"a-thousand-floating-dreams": "Sonhos Flutuantes das Mil Noites",
 	"absolution": "Absolvição",
 	"akuoumaru": "Akuoumaru",
 	"alley-hunter": "Caçador do Beco",
 	"amos-bow": "Arco de Amos",
+	"angelos-heptades": "Os Sete Éditos da Poeira e Luz",
 	"astral-vultures-crimson-plumage": "Plumagem Escarlate do Abutre Astral",
 	"aqua-simulacra": "Aqua Simulacra",
 	"aquila-favonia": "Falcão",
+	"athame-artis": "Corrupção Sombria",
+	"azurelight": "Azul Brilhante",
 	"beacon-of-the-reed-sea": "Sinal dos Mares",
 	"black-tassel": "Borla Preta",
+	"bloodsoaked-ruins": "Ruínas Ensanguentadas",
 	"bloodtained-greatsword": "Espadão Sangrento",
 	"calamity-queller": "Subjugadora de Calamidades",
 	"cashflow-supervision": "Supervisão de Caixa",
 	"cool-steel": "Lâmina Fria",
 	"cranes-echoing-call": "Chamado Ecoante da Garça",
 	"crimson_moon_s-semblance": "Semblante da Lua Carmesim",
+	"dawning-frost": "Estrela Gelada",
 	"debate-club": "Pacifista",
+	"disaster-and-remorse": "Desastre e Remorso",
 	"dragon_s-bane": "Perdição do Dragão",
 	"elegy-for-the-end": "Elegia do Suspiro Final",
 	"emerald-orb": "Orbe Esmeralda",
@@ -30,14 +38,18 @@
 	"favonius-warbow": "Arco de Favonius",
 	"ferrous-shadow": "Espadão de Ferro Branco",
 	"flower-wreathed-feathers": "Penas Cercadas de Flores",
+	"fractured-halo": "Resplendor Fragmentado",
 	"freedom-sworn": "Juramento pela Liberdade",
 	"fruitful-hook": "Gancho Frutífero",
+	"gest-of-the-mighty-wolf": "Balada do Poderoso Lobo",
+	"golden-frostbound-oath": "Ramo Dourado do Juramento Gelado",
 	"haran-geppaku-futsu": "Maremoto da Lua de Futsu",
 	"harbinger-of-dawn": "Prenúncio do Alvorecer",
 	"hunter_s-path": "Caminho do Caçador",
 	"jadefall-splendor": "Esplendor Índigo",
 	"kagura_s-verity": "Prova de Kagura",
 	"key-of-khaj-nisut": "Chave de Hierofania",
+	"lightbearing-moonshard": "Fragmento Lunar da Luz",
 	"light-of-foliar-incision": "Luz das Folhas Cortadas",
 	"lion_s-roar": "Rugido do Leão",
 	"lithic-blade": "Espada Antiga de Millelith",
@@ -49,8 +61,11 @@
 	"memory-of-dust": "Memória da Poeira",
 	"mistsplitter-reforged": "Cortadora da Neblina Reforjada",
 	"mitternachts-waltz": "Valsa do Crepúsculo",
+	"moonweavers-dawn": "Alvorada do Tecedor do Luar",
 	"mountain-bracing-bolt": "Prego Esmagador de Montanhas",
 	"mouun_s-moon": "Lua de Mouun",
+	"nightweavers-looking-glass": "Luneta do Tecedor da Noite",
+	"nocturnes-curtain-call": "Cortinas Noturnas",
 	"peak-patrol-song": "Canção da Patrulha do Pico",
 	"polar-star": "Polar Star",
 	"portable-power-saw": "Serra Elétrica Portátil",
@@ -61,11 +76,13 @@
 	"range-gauge": "Medidor de Alcance",
 	"raven-bow": "Arco de Corvo",
 	"redhorn-stonethresher": "Chifres Vermelhos Destruidores de Pedras",
+	"reliquary-of-truth": "Relicário da Verdade",
 	"rust": "Enferrujado",
 	"sacrificial-bow": "Arco do Sacrifício",
 	"sacrificial-fragments": "Memórias de Sacrifício",
 	"sacrificial-greatsword": "Espadão do Sacrifício",
 	"sacrificial-sword": "Espada do Sacrifício",
+	"sacrificers-staff": "Cajado do Sacrificador",
 	"sharpshooter_s-oath": "Juramento de Sagitário",
 	"silvershower-heartstrings": "Cordas da Chuva Branca",
 	"skyrider-sword": "Espadão do Cavaleiro do Céu",
@@ -79,11 +96,15 @@
 	"splendor-of-tranquil-waters": "Esplendor das Águas Silenciosas",
 	"staff-of-homa": "Báculo de Homa",
 	"staff-of-the-scarlet-sands": "Báculo das Areias Escarlates",
+	"starcallers-watch": "Observatório do Chamador de Estrelas",
 	"sturdy-bone": "Osso Robusto",
 	"summit-shaper": "Cortador de Montanhas",
+	"sunny-morning-sleep-in": "Hibernação Matinal do Ano Novo",
 	"surfs-up": "Hora do Surfe",
+	"symphonist-of-scents": "Sinfonista de Aromas",
 	"the-alley-flash": "Brilho do Beco",
 	"the-bell": "O Sino",
+	"the-daybreak-chronicles": "As Crônicas do Amanhecer",
 	"the-dockhands-assistant": "A Doca",
 	"the-first-great-magic": "Arcana Original",
 	"the-flute": "The Flute",
@@ -96,6 +117,7 @@
 	"tulaytullah_s-remembrance": "Reminiscências de Tulaytullah",
 	"uraku-misugiri": "Urakugo Rensai",
 	"verdict": "Veredito",
+	"vivid-notions": "Coração Resplandecente",
 	"vortex-vanquisher": "Perfuradora Prismática",
 	"wavebreaker_s-fin": "Barbatana do Quebra Ondas",
 	"wandering-evenstar": "Estrela Itinerante",
@@ -103,6 +125,10 @@
 	"wine-and-song": "Vinho e Música",
 	"wolf_s-gravestone": "Túmulo do Lobo",
 	"xiphos-moonlight": "Luz Lunar de Xiphos",
+	"aino": {
+		"name": "Aino",
+		"title": "Máquinas Milagrosas Trim-Trim-Bum"
+	},
 	"albedo": {
 		"name": "Albedo",
 		"title": "Príncipe do Giz"
@@ -111,10 +137,6 @@
 		"name": "Alhaitham",
 		"title": "Reprimenda Instrutiva"
 	},
-	"arlecchino": {
-		"name": "Arlecchino",
-		"title": "Lua Solitária da Escuridão"
-	},
 	"amber": {
 		"name": "Amber",
 		"title": "Aventureira"
@@ -122,6 +144,10 @@
 	"arataki-itto": {
 		"name": "Arataki Itto",
 		"title": "Heroísmo de Hanamizaka"
+	},
+	"arlecchino": {
+		"name": "Arlecchino",
+		"title": "Lua Solitária da Escuridão"
 	},
 	"baizhu": {
 		"name": "Baizhu",
@@ -163,6 +189,10 @@
 		"name": "Chongyun",
 		"title": "Pegadas na Neve"
 	},
+	"citlali": {
+		"name": "Citlali",
+		"title": "Estrela Branca e Obsidiana"
+	},
 	"clorinde": {
 		"name": "Clorinde",
 		"title": "Segurando a Vela, Espreitando as Sombras"
@@ -171,9 +201,17 @@
 		"name": "Collei",
 		"title": "Broto de Renascimento"
 	},
+	"columbina": {
+		"name": "Columbina",
+		"title": "Retorno da Lua Nova"
+	},
 	"cyno": {
 		"name": "Cyno",
 		"title": "Juiz dos Segredos"
+	},
+	"dahlia": {
+		"name": "Dahlia",
+		"title": "Ode and Oblation"
 	},
 	"dehya": {
 		"name": "Dehya",
@@ -191,9 +229,17 @@
 		"name": "Dori",
 		"title": "Tesouro do Jardim dos Sonhos"
 	},
+	"durin": {
+		"name": "Durin",
+		"title": "“As Chamas Eternas”"
+	},
 	"emilie": {
 		"name": "Emilie",
 		"title": "Vislumbres de Mil Aromas"
+	},
+	"escoffier": {
+		"name": "Escoffier",
+		"title": "Brilho de Mil Melodias"
 	},
 	"eula": {
 		"name": "Eula",
@@ -206,6 +252,10 @@
 	"fischl": {
 		"name": "Fischl",
 		"title": "Contemplações da Estrela Noturna"
+	},
+	"flins": {
+		"name": "Flins",
+		"title": "Sombra da Luz Ominosa"
 	},
 	"freminet": {
 		"name": "Freminet",
@@ -230,6 +280,26 @@
 	"hu-tao": {
 		"name": "Hu Tao",
 		"title": "Fragrância de Ameixa Descongelada"
+	},
+	"iansan": {
+		"name": "Iansan",
+		"title": "Forjada na Pedra Ardente"
+	},
+	"ifa": {
+		"name": "Ifa",
+		"title": "Brisa Espiritual"
+	},
+	"illuga": {
+		"name": "Illuga",
+		"title": "Coração em Chamas do Pesadelo"
+	},
+	"ineffa": {
+		"name": "Ineffa",
+		"title": "Estrondo Trovejante"
+	},
+	"jahoda": {
+		"name": "Jahoda",
+		"title": "Sombras da Ventania"
 	},
 	"jean": {
 		"name": "Jean",
@@ -283,13 +353,29 @@
 		"name": "Kuki Shinobu",
 		"title": "Erradicadora das Preocupações"
 	},
+	"lan-yan": {
+		"name": "Lan Yan",
+		"title": "Jade Primaveril"
+	},
+	"lauma": {
+		"name": "Lauma",
+		"title": "Eterna Canção Lunar"
+	},
 	"layla": {
 		"name": "Layla",
 		"title": "Contemplações da Estrela Noturna"
 	},
+	"linnea": {
+		"name": "Linnea",
+		"title": "Caçadora das Maravilhas"
+	},
 	"lisa": {
 		"name": "Lisa",
 		"title": "Bruxa das Rosas"
+	},
+	"lohen": {
+		"name": "Lohen",
+		"title": "Ponta de Flecha Afiada"
 	},
 	"lynette": {
 		"name": "Lynette",
@@ -298,6 +384,10 @@
 	"lyney": {
 		"name": "Lyney",
 		"title": "Espetáculo Fantasmagórico"
+	},
+	"mavuika": {
+		"name": "Mavuika",
+		"title": "Chama da Noite Ardente"
 	},
 	"mika": {
 		"name": "Mika",
@@ -319,9 +409,17 @@
 		"name": "Navia",
 		"title": "Leme da Rosa Radiante"
 	},
+	"nefer": {
+		"name": "Nefer",
+		"title": "Segredo Sob as Areias"
+	},
 	"neuvillette": {
 		"name": "Neuvillette",
 		"title": "Ordenador das Marés"
+	},
+	"nicole": {
+		"name": "Nicole",
+		"title": "Clamor Interior"
 	},
 	"nilou": {
 		"name": "Nilou",
@@ -339,6 +437,10 @@
 		"name": "Ororon",
 		"title": "Sombra do Vento Noturno"
 	},
+	"prune": {
+		"name": "Prune",
+		"title": "Sonhos Infantis Queridos"
+	},
 	"qiqi": {
 		"name": "Qiqi",
 		"title": "Ressurreição Gélida"
@@ -354,6 +456,10 @@
 	"rosaria": {
 		"name": "Rosaria",
 		"title": "Benevolência Espinhosa"
+	},
+	"sandrone": {
+		"name": "Sandrone",
+		"title": "Análise Espelhada"
 	},
 	"sangonomiya-kokomi": {
 		"name": "Sangonomiya Kokomi",
@@ -379,6 +485,10 @@
 		"name": "Sigewinne",
 		"title": "A Filha Transmutada do Dragão"
 	},
+	"skirk": {
+		"name": "Skirk",
+		"title": "Diácono da Ode Divina"
+	},
 	"sucrose": {
 		"name": "Sucrose",
 		"title": "Doçura Inofensiva"
@@ -394,6 +504,14 @@
 	"tighnari": {
 		"name": "Tighnari",
 		"title": "Andarilho Verdejante"
+	},
+	"varesa": {
+		"name": "Varesa",
+		"title": "Ócio Vigoroso"
+	},
+	"varka": {
+		"name": "Varka",
+		"title": "Cavaleiro de Boreas"
 	},
 	"venti": {
 		"name": "Venti",
@@ -451,6 +569,10 @@
 		"name": "Yoimiya",
 		"title": "Dança das Chamas"
 	},
+	"yumemizuki-mizuki": {
+		"name": "Yumemizuki Mizuki",
+		"title": "Sonhos Entrelaçados"
+	},
 	"yun-jin": {
 		"name": "Yun Jin",
 		"title": "Palco Lúcida"
@@ -458,5 +580,9 @@
 	"zhongli": {
 		"name": "Zhongli",
 		"title": "Andarilho do Reino Mortal"
+	},
+	"zibai": {
+		"name": "Zibai",
+		"title": "Primavera Efêmera do Cavalo Branco"
 	}
 }

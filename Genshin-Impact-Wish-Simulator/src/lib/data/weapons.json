@@ -1,6 +1,281 @@
 {
 	"data": [
 		{
+			"itemID": 12517,
+			"name": "torrents-of-spring",
+			"rarity": 5,
+			"weaponType": "claymore",
+			"limited": true,
+			"origin": "snezhnaya",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 15517,
+			"name": "silverdawn",
+			"rarity": 5,
+			"weaponType": "bow",
+			"limited": true,
+			"origin": "snezhnaya",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 15437,
+			"name": "breezeborne-refrain",
+			"rarity": 5,
+			"weaponType": "bow",
+			"limited": true,
+			"origin": "snezhnaya",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 12516,
+			"name": "a-teaspoon-of-transcendence",
+			"rarity": 5,
+			"weaponType": "claymore",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 14523,
+			"name": "disaster-and-remorse",
+			"rarity": 5,
+			"weaponType": "polearm",
+			"limited": true,
+			"origin": "mondstadt",
+			"offset": {
+				"button": { "t": 15, "w": 95, "l": 30 }
+			}
+		},
+		{
+			"itemID": 14523,
+			"name": "angelos-heptades",
+			"rarity": 5,
+			"weaponType": "catalyst",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "w": 70, "t": 30, "l": 35 }
+			}
+		},
+		{
+			"itemID": 15516,
+			"name": "golden-frostbound-oath",
+			"rarity": 5,
+			"weaponType": "bow",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 12515,
+			"name": "gest-of-the-mighty-wolf",
+			"rarity": 5,
+			"weaponType": "claymore",
+			"limited": true,
+			"origin": "mondstadt",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 11519,
+			"name": "lightbearing-moonshard",
+			"rarity": 5,
+			"weaponType": "sword",
+			"limited": true,
+			"origin": "liyue",
+			"offset": {
+				"button": { "t": -15, "w": 90, "l": 30 }
+			}
+		},
+		{
+			"itemID": 14522,
+			"name": "nocturnes-curtain-call",
+			"rarity": 5,
+			"weaponType": "catalyst",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "w": 70, "t": 30, "l": 35 }
+			}
+		},
+		{
+			"itemID": 11518,
+			"name": "athame-artis",
+			"rarity": 5,
+			"weaponType": "sword",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": -15, "w": 90, "l": 30 }
+			}
+		},
+		{
+			"itemID": 15515,
+			"name": "the-daybreak-chronicles",
+			"rarity": 5,
+			"weaponType": "bow",
+			"limited": true,
+			"origin": "mondstadt",
+			"offset": {
+				"button": { "t": 0, "w": 80, "l": 40 }
+			}
+		},
+		{
+			"itemID": 11434,
+			"name": "moonweavers-dawn",
+			"rarity": 4,
+			"weaponType": "sword",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": -15, "w": 90, "l": 30 }
+			}
+		},
+		{
+			"itemID": 13434,
+			"name": "sacrificers-staff",
+			"rarity": 4,
+			"weaponType": "polearm",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": 15, "w": 95, "l": 30 }
+			}
+		},
+		{
+			"itemID": 14434,
+			"name": "dawning-frost",
+			"rarity": 4,
+			"weaponType": "catalyst",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "w": 70, "t": 30, "l": 35 }
+			}
+		},
+		{
+			"itemID": 14521,
+			"name": "reliquary-of-truth",
+			"rarity": 5,
+			"weaponType": "catalyst",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "w": 70, "t": 30, "l": 35 }
+			}
+		},
+		{
+			"itemID": 13516,
+			"name": "bloodsoaked-ruins",
+			"rarity": 5,
+			"weaponType": "polearm",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": 15, "w": 95, "l": 30 }
+			}
+		},
+		{
+			"itemID": 14520,
+			"name": "nightweavers-looking-glass",
+			"rarity": 5,
+			"weaponType": "catalyst",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "w": 70, "t": 30, "l": 35 }
+			}
+		},
+		{
+			"itemID": 13515,
+			"name": "fractured-halo",
+			"rarity": 5,
+			"weaponType": "polearm",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": 15, "w": 95, "l": 30 }
+			}
+		},
+		{
+			"itemID": 11517,
+			"name": "azurelight",
+			"rarity": 5,
+			"weaponType": "sword",
+			"limited": true,
+			"origin": "abyss",
+			"offset": {
+				"button": { "t": -15, "w": 90, "l": 30 }
+			}
+		},
+		{
+			"itemID": 13514,
+			"name": "symphonist-of-scents",
+			"rarity": 5,
+			"weaponType": "polearm",
+			"limited": true,
+			"origin": "fontaine",
+			"offset": {
+				"button": { "t": 15, "w": 95, "l": 30 }
+			}
+		},
+		{
+			"itemID": 14519,
+			"limited": true,
+			"name": "vivid-notions",
+			"rarity": 5,
+			"weaponType": "catalyst",
+			"origin": "inazuma",
+			"offset": {
+				"button": { "t": 30, "w": 65, "l": 30 }
+			}
+		},
+		{
+			"itemID": 14518,
+			"limited": true,
+			"name": "sunny-morning-sleep-in",
+			"rarity": 5,
+			"weaponType": "catalyst",
+			"origin": "inazuma",
+			"offset": {
+				"button": { "t": 30, "w": 65, "l": 30 }
+			}
+		},
+		{
+			"itemID": 14517,
+			"name": "starcallers-watch",
+			"rarity": 5,
+			"weaponType": "catalyst",
+			"limited": true,
+			"origin": "natlan",
+			"offset": {
+				"button": { "w": 60, "t": 35, "l": 65 }
+			}
+		},
+		{
+			"itemID": 12514,
+			"name": "a-thousand-blazing-suns",
+			"rarity": 5,
+			"weaponType": "claymore",
+			"limited": true,
+			"origin": "natlan",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
 			"itemID": 14430,
 			"name": "waveriding-whirl",
 			"rarity": 4,

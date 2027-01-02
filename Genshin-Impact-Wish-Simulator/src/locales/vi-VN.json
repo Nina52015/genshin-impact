@@ -39,6 +39,9 @@
 		"ode-to-the-dawn-breeze": "Áng Thơ #Gió Sớm#",
 		"adrift-in-the-harbor": "#Hội Ngộ# Nơi Trần Thế",
 		"ambrosial-essence": "#Làn Hương# Phảng Phất",
+		"ancient-flame-ablaze": "Nguồn Lửa Cổ Xưa",
+		"angels-reverie": "Khúc Mặc Tưởng #Rực Trời#",
+		"astral-actuation": "#Tinh Nguyên# Vận Hành",
 		"auric-blaze": "#Nắng Vàng# Rực Rỡ",
 		"azure-excursion": "#Dạo Bước# Bên Hoa",
 		"ballad-in-goblets": "#Bài Thơ# Cốc Thánh",
@@ -46,40 +49,59 @@
 		"caution-in-confidence": "#Chìa Khóa# Sắc Lệnh",
 		"chanson-of-many-waters": "#Muôn Nước# Ca Tụng",
 		"conjuring-chiaroscuro": "Ảo Thuật #Tương Phản#",
+		"cornucopia-of-contention": "#Cặp Sừng# Giác Đấu",
 		"dance-of-lantern": "#Ánh Đèn# Ngư Long",
+		"dawns-drifting-reverie": "Bình Minh #Mơ Màng#",
 		"decree-of-the-deeps": "Decree of the #Deeps#",
+		"dewlit-tranquility": "#Sương Đêm# Êm Dịu",
 		"discerner-of-enigmas": "#Tố Nghê# Hiện Thiên",
 		"drifting-luminescence": "#Hồng Châu# Trôi Nổi",
 		"everbloom-violet": "#Sắc Tím# Hoa Đào",
 		"farewell-of-snezhnaya": "#Tạm Biệt# Thủ Đô Băng",
 		"forgefires-blessing": "Chúc Phúc #Lửa Rèn#",
 		"from-ashes-reborn": "#Tro Tàn# Tái Sinh",
+		"frostedge-nocturne": "#Frostedge# Nocturne",
 		"gentry-of-hermitage": "#Đồng Cỏ# Thị Thành",
+		"harmonious-abundance": "#Sung Túc# Hài Hòa",
 		"illuminating-lightning": "#Tia Sét# Xuyên Đêm",
 		"immaculate-pulse": "#Tâm Sáng# Tựa Ngọc",
 		"in-the-name-of-the-rosula": "Nhân Danh #Rosula#",
 		"invitation-to-mundane-life": "#Lời Mời# Pháo Hoa",
+		"la-chanson-cerise": "La Chanson #Cerise#",
 		"leaves-in-the-wind": "#Lá Rụng# Theo Gió",
 		"moment-of-bloom": "#Xích Đoàn# Khai Mở",
+		"moonsong-of-the-groves": "#Khúc Trăng# Rừng Sương",
 		"of-silken-clouds-woven": "#Thêu Mây# Dệt Gấm",
 		"oni_s-royale": "#Quỷ Môn# Đấu Yến",
 		"piercing-shots-crimson-wake": "Sắc Đỏ #Xuyên Phá#",
 		"reign-of-serenity": "#Cô Độc# Giữa Nhân Gian",
+		"remembrance-of-jade-and-stone": "Ký Ức #Ngọc Nham#",
 		"romaritime-meluserenity": "Romaritime #Dịu Dàng#",
+		"roving-chalice-of-dewgrass": "Chén Thánh #Cỏ Sương#",
+		"rubedo-of-white-stone-born": "#Đá Trắng# Hóa Đỏ",
 		"sharktacular-surfari": "#Cá Mập# Lướt Sóng",
 		"secretum-secretorum": "#Hơi Thở# Thần Bí",
 		"seeker-of-flame-wrought-secrets": "#Đi Săn# Trong Lửa",
+		"somnias-a-luna": "Cùng Trăng #Say Giấc#",
 		"sparkling-steps": "Dấu Chân #Của Lửa#",
+		"starry-nights-whispers": "#Trời Sao# Thì Thầm",
 		"tapestry-of-golden-flames": "Thiên Hà #Rực Lửa#",
 		"tempestuous-destiny": "Sóng Gió #Vận Mệnh#",
+		"temptation-of-the-crimson-sands": "#Cát Đỏ# Mê Hoặc",
 		"the-crane-soars-skyward": "#Vân Phủ# Hạc Hành",
 		"the-hearths-ashen-shadow": "Tàn Ảnh #Bên Lò#",
 		"the-heron_s-court": "#Bạch# Hạc Đình",
+		"the-lone-light-knocks-at-night": "Ánh Đèn Đêm Đen",
 		"the-moongrass-enlightenment": "Giác Ngộ #Nguyệt Thảo#",
+		"the-northerly-winds-song-of-triumph": "Gió Bắc Khải Hoàn",
 		"the-transcendent-one-returns": "#Xuất Trần# Nhập Thế",
+		"thunder-rends-the-plains-on-high": "#Sấm Sét# Liên Hoàn",
+		"to-the-looking-glass-the-mademoiselle-said": "Tiệc Trà #Trong Gương#",
 		"twilight-arbiter": "Tà Dương #Phán Quyết#",
 		"twirling-lotus": "Cánh Sen #Đung Đưa#",
-		"viridescent-vigil": "Thủ Hộ #Sắc Xanh#"
+		"viridescent-vigil": "Thủ Hộ #Sắc Xanh#",
+		"void-stars-advent": "#Ánh Sao# Ngang Qua",
+		"ya-hoho-compendium": "Cẩm Nang #Ya-hoho!#"
 	},
 	"editor": {
 		"bannerConfig": "{banner} Configuration",
@@ -336,6 +358,30 @@
 			"breeze-of-sabaa": {
 				"name": "Ngọn Gió Sabaa",
 				"description": "Trang phục tao nhã của Nilou. Chiếc váy nhẹ nhàng như hàng ngàn bông hoa, mang theo hương thơm nhẹ nhàng của gió đông khi bình minh đến, chứa đựng lời chúc phúc tuyệt vời của thế giới cổ tích."
+			},
+			"cherries-snow-laden": {
+				"name": "Tuyết Phủ Hồng Đào",
+				"description": "Phong cách của Hu Tao. Không giống với bộ lễ phục đậm màu của Vãng Sinh Đường, đây là món quà do người bạn thân Xiangling chuẩn bị cho cô ấy. Còn kính râm là nằm trong bộ sưu tập cá nhân của Hu Tao."
+			},
+			"new-years-cheers": {
+				"name": "Niềm Vui Xuân Về",
+				"description": "Phong cách của Xiangling. Chiếc áo khoác đỏ rực rỡ như bếp lò giữa những cơn gió lạnh. Theo góp ý của Hu Tao thì phần mũ được thiết kế dựa theo hình tượng Guoba, rất được Xiangling yêu thích."
+			},
+			"tranquil-banquet": {
+				"name": "Yến Tiệc Tĩnh Lặng",
+				"description": "Trang phục mà Yelan mặc cho ngày nghỉ, vừa trang nhã vừa không mất đi phong thái lạnh lùng, mang đến cảm giác nhàn nhã, nhưng cũng không kém phần “sắc bén”…"
+			},
+			"adventures-in-blazing-hue": {
+				"name": "Hành Trình Sắc Lửa",
+				"description": "Trang phục du ngoạn Natlan của Bennett, màu chủ đạo là màu xanh lam may mắn cùng màu vàng cam rực rỡ, cũng giống như vùng đất tràn trề sức sống này vậy."
+			},
+			"melusent-gift": {
+				"name": "Quà Tặng Của Melusine",
+				"description": "Món quà bất ngờ mà Neuvillette nhận được. Bất ngờ không chỉ đến từ bản thân món quà, mà còn đến từ mỗi một đôi tay nhỏ giúp đỡ khi tham gia tạo ra. Giống như dòng sông hòa vào biển lớn, sương mai cũng ngưng tụ thành phép màu lấp lánh ánh sáng óng ánh."
+			},
+			"rainlit-bamboo-reverie": {
+				"name": "Lắng Nghe Mưa Trúc",
+				"description": "Phong cách của Yaoyao. Bóng dáng cành non gõ án thư, đôi khi khách đến chẳng phải gió."
 			}
 		}
 	},
@@ -460,6 +506,7 @@
 		"proceedPayment": "Tiến hành thanh toán",
 		"qty": "Số lượng",
 		"insufficient": "Không Đủ Tiền",
+		"maxCharacter": "Obtained the maximum possible amount of Stella Fortuna",
 		"crystalTopup": "Crystal Top-Up",
 		"initialBonus": "Initial Topup Bonus",
 		"bonus": "Bonus",

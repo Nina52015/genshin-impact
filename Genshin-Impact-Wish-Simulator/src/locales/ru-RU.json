@@ -39,6 +39,9 @@
 		"ode-to-the-dawn-breeze": "Стихи #утреннего ветра#",
 		"adrift-in-the-harbor": "#Эфемерное# недоверие",
 		"ambrosial-essence": "Эссенция #амброзии#",
+		"ancient-flame-ablaze": "Ослепительное #пламя древности#",
+		"angels-reverie": "#Грёзы# ангела",
+		"astral-actuation": "Звёздное пробуждение",
 		"auric-blaze": "#Пылающее# золото",
 		"azure-excursion": "#Лазурный# поход",
 		"ballad-in-goblets": "#Стихи из# винного кубка",
@@ -46,40 +49,59 @@
 		"caution-in-confidence": "#Сдержанное# благоразумие",
 		"chanson-of-many-waters": "Песнь #водам мира#",
 		"conjuring-chiaroscuro": "Волшебство #света и тени#",
+		"cornucopia-of-contention": "Пиршество зрелищ",
 		"dance-of-lantern": "Танец фонарей",
+		"dawns-drifting-reverie": "#Витающие грёзы# на рассвете",
 		"decree-of-the-deeps": "#Завет# глубин",
+		"dewlit-tranquility": "Безмятежность росы",
 		"discerner-of-enigmas": "Белая #радуга#",
 		"drifting-luminescence": "#Дрейфующее# свечение",
 		"everbloom-violet": "#Вечноцветущий# пурпур",
 		"farewell-of-snezhnaya": "#Зимнее# расставание",
 		"forgefires-blessing": "Благословение пламени",
 		"from-ashes-reborn": "#Прах# перерождённый",
+		"frostedge-nocturne": "#Frostedge# Nocturne",
 		"gentry-of-hermitage": "#Горы# и рынки",
+		"harmonious-abundance": "#Гармония# изобилия",
 		"illuminating-lightning": "Светозарная молния",
 		"immaculate-pulse": "#Биение# мудрого сердца",
 		"in-the-name-of-the-rosula": "Во имя #розы#",
 		"invitation-to-mundane-life": "#Приглашение# к мирской жизни",
+		"la-chanson-cerise": "#Ла шансон# сериз",
 		"leaves-in-the-wind": "#Листья# на ветру",
 		"moment-of-bloom": "#Момент# цветения",
+		"moonsong-of-the-groves": "Лунная песнь #чащи#",
 		"of-silken-clouds-woven": "Сплетение #шёлковых облаков#",
 		"oni_s-royale": "#Пиршество# о́ни",
 		"piercing-shots-crimson-wake": "#Багровый всполох# меткого выстрела",
 		"reign-of-serenity": "Господство безмятежности",
+		"remembrance-of-jade-and-stone": "Думы #нефрита и камня#",
 		"romaritime-meluserenity": "Ромаринская #безмятежность#",
+		"roving-chalice-of-dewgrass": "Скитающаяся чаша #росы#",
+		"rubedo-of-white-stone-born": "Рубедо, воплощённый #белым камнем#",
 		"sharktacular-surfari": "Зубастый сёрф",
 		"secretum-secretorum": "#Таинственные# секреты",
 		"seeker-of-flame-wrought-secrets": "#Искатель# огненных тайн",
+		"somnias-a-luna": "#Лунные# сны",
 		"sparkling-steps": "#Сверкающая# поступь",
+		"starry-nights-whispers": "Шёпот #звёздной ночи#",
 		"tapestry-of-golden-flames": "Гобелен #золотого пламени#",
 		"tempestuous-destiny": "Бушующий #рок#",
+		"temptation-of-the-crimson-sands": "Искушение #красных песков#",
 		"the-crane-soars-skyward": "Журавль взлетает #в небеса#",
 		"the-hearths-ashen-shadow": "Пепельная тень #очага#",
 		"the-heron_s-court": "Сад #белой цапли#",
+		"the-lone-light-knocks-at-night": "Одинокий свет в ночи",
 		"the-moongrass-enlightenment": "#Озарение# лунной травы",
+		"the-northerly-winds-song-of-triumph": "#Триумфальная песнь# северного ветра",
 		"the-transcendent-one-returns": "#Возвращение# в мир смертных",
+		"thunder-rends-the-plains-on-high": "#Гром# сотрясает неба равнины",
+		"to-the-looking-glass-the-mademoiselle-said": "#Собирайся скорей,# Зазеркальный народ!",
 		"twilight-arbiter": "#Сумеречный# вершитель",
 		"twirling-lotus": "Кружащийся #лотос#",
-		"viridescent-vigil": "Патруль лесной #чащи#"
+		"viridescent-vigil": "Патруль лесной #чащи#",
+		"void-stars-advent": "Пришествие #Звезды пустоты#",
+		"ya-hoho-compendium": "Энциклопедия #я-хо-хо!#"
 	},
 	"editor": {
 		"bannerConfig": "{banner} Configuration",
@@ -336,6 +358,30 @@
 			"breeze-of-sabaa": {
 				"name": "Дыхание Сабаа",
 				"description": "Элегантный наряд Нилу. Нежное платье, как будто сотканное из множества цветов, с ароматом, словно восточный ветер на рассвете, несущий благословения сказочной страны."
+			},
+			"cherries-snow-laden": {
+				"name": "Вишни под снегом",
+				"description": "Наряд Ху Тао. Костюм создан в светлой гамме, которая отличается от её привычного тёмного церемониального облачения из ритуального бюро «Ваншэн». Этот наряд - особый подарок от подруги Сян Лин, а очки Ху Тао выбрала из своей личной коллекции."
+			},
+			"new-years-cheers": {
+				"name": "Новогоднее веселье",
+				"description": "Костюм Сян Лин. Ярко-красная, словно раскалённая печь среди холодных ветров, куртка и шапка, которые по совету Ху Тао были вдохновлены внешностью Гобы. Идеальное сочетание для Сян Лин."
+			},
+			"tranquil-banquet": {
+				"name": "Банкет безмятежности",
+				"description": "Наряд, который Е Лань подготовила для отдыха. Изысканный и утончённый, он передаёт атмосферу безмятежности, но при этом в нём чувствуется скрытая угроза…"
+			},
+			"adventures-in-blazing-hue": {
+				"name": "Пылающие приключения",
+				"description": "Наряд Беннета для путешествий по Натлану окрашен в удачный озёрно-голубой с вкраплениями пламенного жёлто-оранжевого. Он излучает неукротимую жизненную силу, как и сама эта огненная земля."
+			},
+			"melusent-gift": {
+				"name": "Подарок мелюзин",
+				"description": "Сюрприз для Нёвиллета. Восторг вызывает не только сам подарок, но и маленькие ручки, которые участвовали в его создании. Как реки впадают в безбрежное море, так и капли росы могут соединиться, чтобы создать чудо, переливающееся всеми цветами радуги."
+			},
+			"rainlit-bamboo-reverie": {
+				"name": "Бамбуковые грёзы в дождь",
+				"description": "Наряд Яо Яо. Тени молодых побегов скользят по столу, ветер привёл нового гостя."
 			}
 		}
 	},
@@ -460,6 +506,7 @@
 		"proceedPayment": "Оплатить",
 		"qty": "Количество",
 		"insufficient": "Недостаточно средств",
+		"maxCharacter": "Obtained the maximum possible amount of Stella Fortuna",
 		"crystalTopup": "Пополнение кристаллов",
 		"initialBonus": "Initial Topup Bonus",
 		"bonus": "Bonus",

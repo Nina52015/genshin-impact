@@ -540,6 +540,194 @@
 				"Add New Weapon: <b> Astral Vulture's Crimson Plumage (5★)</b>",
 				"Add New Weapons: <b>Sturdy Bone</b>, <b>Flower-Wreathed Feathers</b> & <b>Waveriding Whirl</b> (4★)"
 			]
+		},
+		{
+			"date": "30 Dec 2024",
+			"description": [
+				"<b>HAPPY NEW YEAR!!</b>",
+				"Add New Character: <strong> Mavuika (5★)</strong>",
+				"Add New Character: <strong> Citlali (5★)</strong>",
+				"Add New Character: <strong> Lan Yan (4★)</strong>",
+				"Add New Outfit: <b> Cherries Snow-Laden (4★)</b>",
+				"Add New Outfit: <b> New Year's Cheers (4★)</b>"
+			]
+		},
+		{
+			"date": "11 Feb 2025",
+			"description": [
+				"Add New Character: <strong> Yumemizuki Mizuki (5★)</strong>",
+				"Add New Outfit: <b> Silvershower Heartstrings (5★)</b>"
+			]
+		},
+		{
+			"date": "04 Mar 2025",
+			"description": ["Add <strong> Wriothesley 1st rerun</strong>", "Add <b> Furina 2nd rerun</b>"]
+		},
+		{
+			"date": "24 Mar 2025",
+			"description": [
+				"Add New Character: <strong> Varesa (5★)</strong>",
+				"Add New Character: <strong> Iansan (4★)</strong>"
+			]
+		},
+		{
+			"date": "15 Apr 2025",
+			"description": ["Add <b> Xilonen 1st rerun</b>", "Add <strong> Venti 5th rerun</strong>"]
+		},
+		{
+			"date": "05 Apr 2025",
+			"description": [
+				"Add New Character: <strong> Escoffier (5★)</strong>",
+				"Add New Character: <strong> Ifa (4★)</strong>"
+			]
+		},
+		{
+			"date": "25 Mar 2025",
+			"description": [
+				"Add <strong> Raiden Shogun 5th rerun Banner</strong>",
+				"Add <strong> Kinich 1st rerun </strong>",
+				"Add <strong> Inazuma Chronicled Banned </strong>"
+			]
+		},
+		{
+			"date": "16 Jun 2025",
+			"description": [
+				"Add New Character: <strong> Skirk (5★)</strong>",
+				"Add New Character: <strong> Dahlia (4★)</strong>"
+			]
+		},
+		{
+			"date": "27 Jul 2025",
+			"description": [
+				"Add New Character: <strong> Ineffa (5★)</strong>",
+				"Add New Yelan's Outfit: <b> Tranquil Banquet (4★)</b>",
+				"Add New Bennett's Outfit: <b> Adventures in Blazing Hue (4★)</b>"
+			]
+		},
+		{
+			"date": "18 Aug 2025",
+			"description": [
+				"Add <strong> Mualani 1st rerun Banner</strong>",
+				"Add <strong> Chasca 1st rerun </strong>"
+			]
+		},
+		{
+			"date": "30 Aug 2025",
+			"description": [
+				"Add New Character: <strong> Lauma (5★)</strong>",
+				"Add <strong> Nahida 4th rerun Banner</strong>",
+				"Add <strong> Sumeru Chronicle Banner </strong>"
+			]
+		},
+		{
+			"date": "28 Sep 2025",
+			"description": [
+				"Add New Character: <strong> Flins (5★)</strong>",
+				"Add <strong> Yelan 4th rerun </strong>"
+			]
+		},
+		{
+			"date": "20 Oct 2025",
+			"description": [
+				"Add New Character: <strong> Nefer (5★)</strong>",
+				"Add <strong> Navia 4th rerun </strong>"
+			]
+		},
+		{
+			"date": "08 Nov 2025",
+			"description": [
+				"Add <strong> Zhonly 6th rerun </strong>",
+				"Add <strong> Arlecchino 2nd rerun </strong>"
+			]
+		},
+		{
+			"date": "02 Dec 2025",
+			"description": [
+				"Add New Character <strong> Durin (5★) </strong>",
+				"Add <strong> Venti 6th rerun </strong>"
+			]
+		},
+		{
+			"date": "31 Dec 2025",
+			"description": [
+				"Add <strong> Varesa 1st rerun </strong>",
+				"Add <strong> Xilonen 2nd rerun </strong>"
+			]
+		},
+		{
+			"date": "12 Jan 2026",
+			"description": [
+				"Add New Character <strong> Columbina (5★) </strong>",
+				"Add <strong> Ineffa 1st rerun </strong>"
+			]
+		},
+		{
+			"date": "30 Jan 2026",
+			"description": [
+				"Add New Character <strong> Zibai (5★) </strong>",
+				"Add New Character <strong> Illuga (4★) </strong>",
+				"Add <strong> Neuvillette 3rd rerun </strong>"
+			]
+		},
+		{
+			"date": "23 Feb 2026",
+			"description": [
+				"Add New Character <strong> Varka (5★) </strong>",
+				"Add <strong> Flins 2nd rerun </strong>"
+			]
+		},
+		{
+			"date": "16 Mar 2026",
+			"description": [
+				"Add <strong> Escoffier 1st Rerun </strong>",
+				"Add <strong> Skirk 1st Rerun </strong>"
+			]
+		},
+		{
+			"date": "07 Apr 2026",
+			"description": [
+				"Add New Character: <strong> Linnea (5★)</strong>",
+				"Add <strong> Chasca 2nd Rerun </strong>"
+			]
+		},
+		{
+			"date": "27 May 2026",
+			"description": [
+				"Add <strong> Lauma 1st rerun </strong>",
+				"Add <strong> Nefer 1st rerun </strong>"
+			]
+		},
+		{
+			"date": "19 May 2026",
+			"description": [
+				"Add New Character: <strong> Nicole (5★)</strong>",
+				"Add New Character <strong> Prune (4★) </strong>",
+				"Add <strong> Durin 1st rerun banner </strong>"
+			]
+		},
+		{
+			"date": "30 June 2026",
+			"description": [
+				"Add New Character: <strong> Sandrone (5★)</strong>",
+				"Add <strong> Citlali 2nd rerun banner </strong>"
+			]
+		},
+		{
+			"featured": true,
+			"date": "14 Dec 2026",
+			"description": [
+				"Add <strong> Columbina 2nd rerun banner </strong>",
+				"Add <strong> Raiden Shogun 7th rerun banner </strong>"
+			]
+		},
+		{
+			"featured": true,
+			"date": "14 Dec 2026",
+			"description": [
+				"Add New Character: <strong> Anastasya (5★)</strong>",
+				"Add New Character: <strong> Danica (5★)</strong>",
+				"Sorry for the late update, the missing banners will be added soon!"
+			]
 		}
 	]
 }
